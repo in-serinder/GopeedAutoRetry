@@ -1,15 +1,10 @@
 import gopeed from 'gopeed';
 
 gopeed.events.onError((ctx) => {
-  ctx.res = {
-    name: 'example',
-    files: [{
-      name: 'index.html',
-      req: {
-        url: 'https://example.com',
-      },
-    }, ],
-  };
+
+  if (ctx.res.task.status === 'pause') {
+    ctx.res.continue();
+  }
   console.log(ctx.res);
   alert(lol);
 });
