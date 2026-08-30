@@ -1,8 +1,8 @@
 {
   "name": "gopeed-extention-demo",
   "author": "in-serinder",
-  "title": "gopeed extention demo title",
-  "description": "gopeed extention demo description",
+  "title": "gopeed 自动重试插件",
+  "description": "gopeed 自动重试插件，当下载失败时，自动重试，opeed 发生错误时，自动重试下载",
   "icon": "",
   "version": "1.0.0",
   "homepage": "",
